@@ -7,7 +7,7 @@ Available on bioRxiv: [doi.org/10.1101/2025.07.28.667258](https://www.biorxiv.or
 
 This simulation explores how mitochondrial superoxide influences calcium dynamics through a proposed frequency modulation mechanism.
 
----
+----
 
 # 2. Prerequisites
 
